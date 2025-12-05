@@ -1,0 +1,20 @@
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore local configuration
+config.json
+
+# Ignore logs
+*.log
+
+# Ignore temporary files
+seminario.tmp
+
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore OS metadata
+.DS_Store
+Thumbs.db
