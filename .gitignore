@@ -9,7 +9,7 @@ config.json
 *.log
 
 # Ignore temporary files
-seminario.tmp
+*.tmp
 
 # Ignore virtual environments
 venv/
